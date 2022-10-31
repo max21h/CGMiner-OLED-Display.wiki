@@ -48,5 +48,5 @@ The JSON response looks like:
 	`"id": 1`
 `}`
 
-So you can change the following lines to display other data (e.g. summary['SUMMARY'][0]['MHS 5m'] for GH/s 5m)
+So you can change the following lines to display other data (e.g. summary['SUMMARY'][ 0 ]['MHS 5m'] for GH/s 5m)
 <img width="865" alt="image" src="https://user-images.githubusercontent.com/116381805/198972855-51f58006-20ca-495e-a855-79f1cd2d741b.png">
