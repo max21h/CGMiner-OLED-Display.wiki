@@ -1,0 +1,52 @@
+Welcome to the CGMiner-OLED-Display wiki!
+
+The Data is fetched as JSON from CGMiner-API. So you could adapt the cgMinerStats.py to display other data.
+The JSON response looks like:
+`{`
+	`"STATUS": [`
+		`{`
+			`"STATUS": "S",`
+			`"When": 1666969442,`
+			`"Code": 11,`
+			`"Msg": "Summary",`
+			`"Description": "cgminer 4.12.0"`
+		`}`
+	`],`
+	`"SUMMARY": [`
+		`{`
+			`"Elapsed": 6034,`
+			`"MHS av": 260669.25,`
+			`"MHS 5s": 274168.32,`
+			`"MHS 1m": 264469.85,`
+			`"MHS 5m": 261132.4,`
+			`"MHS 15m": 260662.92,`
+			`"Found Blocks": 0,`
+			`"Getworks": 115,`
+			`"Accepted": 1679,`
+			`"Rejected": 13,`
+			`"Hardware Errors": 128,`
+			`"Utility": 16.7,`
+			`"Discarded": 176829,`
+			`"Stale": 0,`
+			`"Get Failures": 0,`
+			`"Local Work": 356988,`
+			`"Remote Failures": 0,`
+			`"Network Blocks": 11,`
+			`"Total MH": 1572772570.0,`
+			`"Work Utility": 3641.69,`
+			`"Difficulty Accepted": 332968.0,`
+			`"Difficulty Rejected": 2262.0,`
+			`"Difficulty Stale": 0.0,`
+			`"Best Share": 646953,`
+			`"Device Hardware%": 0.0349,`
+			`"Device Rejected%": 0.6177,`
+			`"Pool Rejected%": 0.6748,`
+			`"Pool Stale%": 0.0,`
+			`"Last getwork": 1666969442`
+		`}`
+	`],`
+	`"id": 1`
+`}`
+
+So you can change the following lines to display other data (e.g. summary['SUMMARY'][0]['MHS 5m'] for GH/s 5m)
+<img width="865" alt="image" src="https://user-images.githubusercontent.com/116381805/198972855-51f58006-20ca-495e-a855-79f1cd2d741b.png">
